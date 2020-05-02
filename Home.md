@@ -1,1 +1,2 @@
-Welcome to the MFFJam wiki!
+[FR](https://github.com/FlowArg/MFFJam/wiki/Home-(FR))
+[EN](https://github.com/FlowArg/MFFJam/wiki/Home-(EN))
