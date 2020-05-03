@@ -4,7 +4,7 @@ Bienvenue sur le wiki officiel du Mod StarCraft !
 Ce mod est disponible en **1.15.2**, à partir de la version stable de **Forge 1.15.2**.
 
 * #### La Force
-La Force est l'énergie spirituelle qui nous permet de manier correctement les lasers sans se faire mal. Elle est obtenable via l'armure de storm trooper. Si vous mourrez, vous perdrez toute votre force ! Ne la gaspillé pas, vous en aurez besoin pour combattre les forces du mal...
+La Force est l'énergie spirituelle qui nous permet de manier correctement les lasers sans se faire mal. Elle est obtenable via l'armure de storm trooper. Si vous mourrez, vous perdrez toute votre force ! Ne la gaspillée pas, vous en aurez besoin pour combattre les forces du mal...
 
 * ##### Items
 Il y a dans le mod des sabres lasers, bien que les rendus en F5 et dans l'inventaire soient légèrement buggés, ces lasers sont dotés d'une bonne puissance et d'une extrême rapidité. Lors d'un clique droit sur un laser allumé, il s'éteind, et vice versa. Cependant, lors d'un sneak-clique droit, le sabre laser change de couleur !
